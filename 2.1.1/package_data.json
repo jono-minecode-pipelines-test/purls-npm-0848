@@ -1,0 +1,50 @@
+{
+    "name": "003-simple-calculator",
+    "version": "2.1.1",
+    "description": "\"003-simple-calculator\"",
+    "main": "main.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "003-simple-calculator@2.1.1",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-6vSTqW/+ovQH+h40jsvlwKpSDSOPOeh9UYcLtUJoTB/XcBgOB/U/6mP6Z9/n6OX+a9n+nmXBujmGYHU74025rw==",
+        "shasum": "7f2695e1e5d8a1621dfe45d61045ba448979abf9",
+        "tarball": "https://registry.npmjs.org/003-simple-calculator/-/003-simple-calculator-2.1.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14662,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDxdgK/cMCjmLvMbPhg7yPaR6NtACzKn6d852r07H5d9QIhAKiteKi1mMQ+71UuE9H8HjKYHzgOK6DJuDMun8PnbL7o"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "nidanasar",
+        "email": "nidashafqet@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "nidanasar",
+            "email": "nidashafqet@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/003-simple-calculator_2.1.1_1711752961963_0.2724442739877295"
+    },
+    "_hasShrinkwrap": false
+}

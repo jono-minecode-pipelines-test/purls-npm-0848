@@ -1,0 +1,54 @@
+{
+    "name": "-b4rz4-cli-number-guessing",
+    "version": "1.0.0",
+    "description": "This is a cli based number guessing game.",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "-b4rz4-cli-number-guessing": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "-b4rz4-cli-number-guessing@1.0.0",
+    "gitHead": "323d02332a7869c195cd4562c54e9b5978bf35e0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-+qEQGrwChzbweFichD2KtdP2ZFmXxYf/BuBm5kHiUdV4MmCMNdbHbdLakABATf4D09zGBPaGxjqmdpqzTdhZcw==",
+        "shasum": "ab7158b91599b18cdf9c88e6fdbfbfc0979c059b",
+        "tarball": "https://registry.npmjs.org/-b4rz4-cli-number-guessing/-/-b4rz4-cli-number-guessing-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 14231,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIB7ND9mTopk3gAH4jhYWE5YLPYPwbh9bVLDrckrhxcHRAiAymloFQRONVgezMp0EJf9yFIQfqPWWqfDn6GfJZO1jRg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "barzashafeeq12",
+        "email": "barzashafeeq12@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "barzashafeeq12",
+            "email": "barzashafeeq12@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-b4rz4-cli-number-guessing_1.0.0_1711190382494_0.8842100114804705"
+    },
+    "_hasShrinkwrap": false
+}

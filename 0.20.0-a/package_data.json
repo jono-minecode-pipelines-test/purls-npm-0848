@@ -1,0 +1,92 @@
+{
+    "name": "--123hoodmane-pyodide",
+    "version": "0.20.0-a",
+    "description": "The Pyodide JavaScript package",
+    "keywords": [
+        "python",
+        "webassembly"
+    ],
+    "homepage": "https://github.com/pyodide/pyodide",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/pyodide/pyodide.git"
+    },
+    "bugs": {
+        "url": "https://github.com/pyodide/pyodide/issues"
+    },
+    "license": "Apache-2.0",
+    "devDependencies": {
+        "@rollup/plugin-commonjs": "^21.0.1",
+        "@rollup/plugin-node-resolve": "^13.1.3",
+        "@types/emscripten": "^1.39.5",
+        "@types/node-fetch": "^3.0.3",
+        "@types/ws": "^8.5.3",
+        "error-stack-parser": "^2.0.6",
+        "mocha": "^9.0.2",
+        "prettier": "^2.2.1",
+        "rollup": "^2.48.0",
+        "rollup-plugin-terser": "^7.0.2",
+        "rollup-plugin-ts": "^2.0.5",
+        "terser": "^5.7.0",
+        "ts-node": "^10.4.0",
+        "tsd": "^0.15.1",
+        "typedoc": "^0.22.11",
+        "typescript": "^4.2.4"
+    },
+    "type": "module",
+    "main": "../../dist/pyodide.js",
+    "module": "../../dist/pyodide.mjs",
+    "scripts": {
+        "test": "mocha --loader node_modules/ts-node/dist/esm.js"
+    },
+    "mocha": {
+        "timeout": 30000,
+        "file": "./test/conftest.mjs"
+    },
+    "tsd": {
+        "compilerOptions": {
+            "lib": [
+                "ES2018",
+                "DOM"
+            ]
+        }
+    },
+    "dependencies": {
+        "base-64": "^1.0.0",
+        "node-fetch": "^2.6.1",
+        "ws": "^8.5.0"
+    },
+    "_id": "--123hoodmane-pyodide@0.20.0-a",
+    "_nodeVersion": "14.4.0",
+    "_npmVersion": "6.14.5",
+    "dist": {
+        "integrity": "sha512-pAodtUew7USoj3JKO3/0PdBxTFhfs4kgcHF4IsJOx240TdIrbRI2/dFvuu32tOq2yZr+cZrO5zE9OqqMyOhJcg==",
+        "shasum": "ed7fbdde4995a07c734fe34e8b95f5afdef7c06c",
+        "tarball": "https://registry.npmjs.org/--123hoodmane-pyodide/-/--123hoodmane-pyodide-0.20.0-a.tgz",
+        "fileCount": 2,
+        "unpackedSize": 2898,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHhY1RneFnz2DDE15JJLFgNNNsy7pVIcHKGxQnyKGT1nAiAnyDk6KCEqFAN6JQjCxIIGlsVQgxTLgP2lxclhcUUWzg=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiVNtBACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpGiA/+Pg4lFFnv8gHCLB0ozlkB7/jBeMeNopBsQqKHRG3QT2DJ9k/z\r\nwd3QIw+p8t1HKOEG18t+3zwPq82BQKA25JMX5zZ+szSHY8f9MNWF1EG9aQPm\r\n5pyjjB9R7xHOCMFXSHbnQAbANgTR0eJpE2GNx/1EFr4XgtvY2W2NGWufRR6Q\r\nc0YPdOS/PVCXB494xKAy/AV6wo+XPQ7LyS+8jxWtkSGj+r2dyc6QShNK1UmT\r\nuzcecKBokSAVl2kwTpaBnXSj8N1KJIfcfHvozGFquird/8IbmDBEs2rvZVPB\r\nIcS+0/GxC/r6oIZuozpuD6BeI+cBUim1rSCiJJYgOpwCKll2SoubZNO6GKmV\r\nyLJ+sEZsvG5KpnOQmwlzWpFv/11RyO3hbFDoxQ8L6lCwvuHYjZLE15PXP9F/\r\n8bOPzohhd7jqu9Pqrs6M8hy8OPtRPVaptuos7nMszMM+L23CjQsNysjeQLhV\r\nQ+392Pw5vEFUZGarYshLKfurWcPzzaipxyGhPyQV+nSFsWRfsVO1P76rJInW\r\nAgFZHkQMMHozxGQVGqvTcXswVJUAiT5kuN0NhqOOFraq36UlXpzvY/pvl1m3\r\n1itBB1x+zyRpfcaI4BHIitUN/rKDcKZJ7gD1swpCmyaFKAkzHADJERUBGsLW\r\nsgox8J98uiYznMavBOx5w6Lid6MBCyQ4e6M=\r\n=8auL\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "hoodmane",
+        "email": "roberthoodchatham@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hoodmane",
+            "email": "roberthoodchatham@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/--123hoodmane-pyodide_0.20.0-a_1649728321045_0.21729663996055804"
+    },
+    "_hasShrinkwrap": false
+}
